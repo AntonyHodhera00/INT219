@@ -1,0 +1,28 @@
+*{
+    background-color: blueviolet;
+   font-family: cursive;
+}
+#fullname{
+    background-color: aqua;
+}
+#email{
+    background-color: aqua;
+}
+#password{
+    background-color: aqua;
+}
+#personal{
+    background-color: brown;
+    color: brown;
+}
+#business{
+    background-color: blue;
+    color: blue;
+}
+.control{
+    justify-content: center;
+    place-items: center;
+    border: dashed;
+    padding-left: 1%; 
+    padding-right: 1%;
+}
