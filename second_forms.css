@@ -28,3 +28,10 @@
     border-left: 0cap;
     
 }
+.divform{
+     width: 100%;
+      max-width: 400px;        
+      padding: 2rem;           
+      background-color: #ffffff;
+      border-radius: 12px;
+}
